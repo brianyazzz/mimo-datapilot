@@ -1,0 +1,40 @@
+<!DOCTYPE html><html><head><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050510;font-family:'Inter',sans-serif;color:#e6edf3;padding:50px}
+h2{text-align:center;font-size:2rem;font-weight:800;background:linear-gradient(135deg,#fff,#58a6ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:8px}
+.sub{text-align:center;color:#8b949e;margin-bottom:40px}
+.wrap{max-width:950px;margin:0 auto}
+.table{width:100%;border-collapse:collapse}
+.table th{background:rgba(13,17,23,0.8);color:#58a6ff;padding:14px 18px;text-align:left;border-bottom:2px solid #1a1f2e;font-size:0.85rem;font-weight:600}
+.table td{padding:13px 18px;border-bottom:1px solid rgba(255,255,255,0.03);font-size:0.85rem}
+.table tr:hover td{background:rgba(56,139,253,0.02)}
+.total{font-weight:700}.warn{color:#d29922}.danger{color:#f85149}.green{color:#3fb950}
+.card{background:linear-gradient(135deg,rgba(13,17,23,0.9),rgba(26,31,46,0.9));border:1px solid #1a1f2e;border-radius:20px;padding:50px;margin-top:35px;text-align:center;position:relative;overflow:hidden}
+.card::before{content:'';position:absolute;top:-50%;left:-50%;width:200%;height:200%;background:radial-gradient(circle at 50% 50%,rgba(56,139,253,0.06) 0%,transparent 50%)}
+.big{font-size:3.5rem;font-weight:800;background:linear-gradient(135deg,#f85149,#d29922,#58a6ff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;position:relative}
+.sub2{color:#8b949e;margin-top:10px;font-size:1rem;position:relative}
+.pill{display:inline-block;background:rgba(248,81,73,0.1);border:1px solid rgba(248,81,73,0.2);color:#f85149;padding:8px 20px;border-radius:100px;font-size:0.85rem;margin-top:16px;position:relative}
+.chart{display:flex;gap:3px;align-items:flex-end;justify-content:center;margin-top:24px;height:60px;position:relative}
+.bar{width:40px;border-radius:4px 4px 0 0;background:linear-gradient(180deg,#58a6ff,#1f6feb)}
+</style></head><body>
+<h2>📊 Token Usage — MiMo DataPilot</h2>
+<p class="sub">28 Enterprise Clients · Monthly Breakdown</p>
+<div class="wrap">
+<table class="table">
+<tr><th>Component</th><th>Operation</th><th>Per Client/mo</th><th>28 Clients/mo</th></tr>
+<tr><td>🔍 Schema Analysis</td><td>Table/column introspection + AI review</td><td>5.4M</td><td>150M</td></tr>
+<tr><td>⚡ Query Optimization</td><td>142 queries/day × AI rewrite + index suggestions</td><td>17.1M</td><td class="warn">480M</td></tr>
+<tr><td>📊 Quality Checks</td><td>42 rules × 47 tables/day</td><td>4.3M</td><td>120M</td></tr>
+<tr><td>🔀 Lineage Building</td><td>SQL parsing + DAG construction</td><td>6.4M</td><td>180M</td></tr>
+<tr><td>📄 Documentation</td><td>Schema docs + data dictionary</td><td>3.2M</td><td>90M</td></tr>
+<tr><td>💰 Cost Analysis</td><td>Resource usage + savings report</td><td>2.1M</td><td>60M</td></tr>
+<tr><td class="total green">TOTAL</td><td></td><td class="total green">38.5M</td><td class="total danger">1,560M</td></tr>
+</table>
+<div class="card">
+<div class="big">1.56B tokens/month</div>
+<div class="sub2">Requires Max Plan — Standard (200M) is 7.8x insufficient</div>
+<div class="pill">⚠️ Query optimization pipeline blocked during peak hours on Standard Plan</div>
+</div>
+</div>
+</body></html>

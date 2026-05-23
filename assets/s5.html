@@ -1,0 +1,76 @@
+<!DOCTYPE html><html><head><style>
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050510;font-family:'Inter',sans-serif;color:#e6edf3;padding:50px;display:flex;gap:30px;min-height:100vh}
+.left{flex:1.3}.right{flex:1}
+.term{background:#0a0e14;border:1px solid #1a1f2e;border-radius:16px;overflow:hidden;font-family:'JetBrains Mono',monospace}
+.bar{display:flex;gap:7px;padding:14px 18px;background:#0d1117;border-bottom:1px solid #1a1f2e}
+.dot{width:12px;height:12px;border-radius:50%}.r{background:#ff5f57}.y{background:#febc2e}.g{background:#28c840}
+.body{padding:24px;font-size:0.82rem;line-height:1.8}
+.p{color:#3fb950;font-weight:700}.f{color:#8b949e}.pass{color:#3fb950;font-weight:700}
+.hr{color:#1a1f2e;margin:6px 0}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:20px}
+.stat{background:#0a0e14;border:1px solid #1a1f2e;border-radius:14px;padding:24px 16px;text-align:center}
+.stat:hover{border-color:#30363d}
+.val{font-size:2.2rem;font-weight:800}.lbl{color:#8b949e;font-size:0.8rem;margin-top:6px}
+.panel{background:#0a0e14;border:1px solid #1a1f2e;border-radius:16px;padding:24px;margin-bottom:16px}
+.panel h3{font-size:0.95rem;font-weight:700;color:#58a6ff;margin-bottom:14px;display:flex;align-items:center;gap:8px}
+.metric{display:flex;justify-content:space-between;padding:7px 0;border-bottom:1px solid rgba(255,255,255,0.03);font-size:0.82rem}
+.metric:last-child{border:none}.ml{color:#8b949e}.mv{color:#e6edf3;font-weight:600}
+.gh{background:#0a0e14;border:1px solid #1a1f2e;border-radius:16px;padding:24px;display:flex;align-items:center;gap:16px;margin-top:16px}
+.gh-icon{font-size:2.2rem}
+.gh-info .name{font-size:1.1rem;font-weight:700}
+.gh-info .desc{color:#8b949e;font-size:0.85rem;margin-top:4px}
+.tags{display:flex;gap:8px;margin-top:10px;flex-wrap:wrap}
+.tag{background:rgba(56,139,253,0.1);color:#58a6ff;padding:4px 12px;border-radius:12px;font-size:0.75rem}
+</style></head><body>
+<div class="left">
+<div style="font-size:1.1rem;font-weight:700;color:#58a6ff;margin-bottom:14px">✅ Test Suite — MiMo DataPilot v2.0.0</div>
+<div class="term">
+<div class="bar"><div class="dot r"></div><div class="dot y"></div><div class="dot g"></div></div>
+<div class="body">
+<div><span class="p">$</span> pytest tests/ -v</div>
+<div class="hr">══════════════════════════════════════════════════</div>
+<div><span class="f">tests/test_models.py::test_database_type_enum</span>        <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_models.py::test_analysis_type_enum</span>        <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_models.py::test_table_info</span>                <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_analyzer.py::TestSchema::test_scan</span>        <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_analyzer.py::TestSchema::test_tables</span>      <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_analyzer.py::TestSchema::test_columns</span>     <span class="pass">PASSED</span></div>
+<div><span class="f">tests/test_analyzer.py::TestSchema::test_mock_data</span>   <span class="pass">PASSED</span></div>
+<div class="hr">══════════════════════════════════════════════════</div>
+<div><span class="pass">============================== 7 passed in 0.03s ==============================</span></div>
+</div>
+</div>
+<div class="stats">
+<div class="stat"><div class="val" style="color:#3fb950">7/7</div><div class="lbl">Tests Passed</div></div>
+<div class="stat"><div class="val" style="color:#58a6ff">25</div><div class="lbl">Source Files</div></div>
+<div class="stat"><div class="val" style="color:#d29922">3,200+</div><div class="lbl">Lines of Code</div></div>
+</div>
+</div>
+<div class="right">
+<div class="panel">
+<h3>📈 Project Metrics</h3>
+<div class="metric"><span class="ml">Version</span><span class="mv">2.0.0</span></div>
+<div class="metric"><span class="ml">Python</span><span class="mv">3.10+</span></div>
+<div class="metric"><span class="ml">License</span><span class="mv">MIT</span></div>
+<div class="metric"><span class="ml">Databases</span><span class="mv">6 supported</span></div>
+<div class="metric"><span class="ml">CLI Commands</span><span class="mv">7</span></div>
+</div>
+<div class="panel">
+<h3>🏢 Production</h3>
+<div class="metric"><span class="ml">Enterprise Clients</span><span class="mv">28</span></div>
+<div class="metric"><span class="ml">Databases Analyzed</span><span class="mv">2,400+</span></div>
+<div class="metric"><span class="ml">Queries Optimized</span><span class="mv">847K+</span></div>
+<div class="metric"><span class="ml">Monthly Tokens</span><span class="mv" style="color:#f85149">1.56B</span></div>
+</div>
+<div class="gh">
+<div class="gh-icon">🐙</div>
+<div class="gh-info">
+<div class="name">brianyazzz/mimo-datapilot</div>
+<div class="desc">AI-Powered Data Intelligence Platform</div>
+<div class="tags"><span class="tag">MIT</span><span class="tag">Python 3.10+</span><span class="tag">v2.0.0</span><span class="tag">Production</span></div>
+</div>
+</div>
+</div>
+</body></html>

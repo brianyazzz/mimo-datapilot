@@ -1,0 +1,52 @@
+<!DOCTYPE html><html><head><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050510;font-family:'Inter',sans-serif;color:#e6edf3;padding:50px}
+h2{text-align:center;font-size:2rem;font-weight:800;background:linear-gradient(135deg,#fff,#58a6ff,#bc8cff);-webkit-background-clip:text;-webkit-text-fill-color:transparent;margin-bottom:16px}
+.sub{text-align:center;color:#8b949e;margin-bottom:50px;font-size:0.95rem}
+.pipeline{display:flex;align-items:center;justify-content:center;gap:0;margin-bottom:50px}
+.step{background:rgba(13,17,23,0.8);border:1px solid #1a1f2e;border-radius:16px;padding:20px 28px;text-align:center;min-width:130px;position:relative;backdrop-filter:blur(10px);transition:all 0.3s}
+.step:hover{border-color:#58a6ff;transform:translateY(-3px)}
+.step .icon{font-size:2rem;margin-bottom:8px}
+.step .name{font-size:0.9rem;font-weight:600}
+.step .desc{font-size:0.7rem;color:#8b949e;margin-top:4px}
+.step.core{border-color:rgba(56,139,253,0.3);background:rgba(56,139,253,0.05)}
+.arrow{color:#3fb950;font-size:1.5rem;padding:0 10px;font-weight:300}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;max-width:950px;margin:0 auto}
+.box{background:rgba(13,17,23,0.6);border:1px solid #1a1f2e;border-radius:16px;padding:28px;backdrop-filter:blur(10px);transition:all 0.3s}
+.box:hover{border-color:#30363d}
+.box h3{font-size:1rem;font-weight:700;margin-bottom:14px;display:flex;align-items:center;gap:10px}
+.box h3 .icon{font-size:1.2rem}
+.box ul{list-style:none;font-size:0.85rem;color:#8b949e}
+.box li{padding:6px 0;border-bottom:1px solid rgba(255,255,255,0.03)}
+.box li:last-child{border:none}
+.box li::before{content:"→ ";color:#58a6ff;font-weight:600}
+.highlight{border-color:rgba(56,139,253,0.3) !important;background:rgba(56,139,253,0.03) !important}
+.footer{text-align:center;margin-top:40px;color:#30363d;font-size:0.8rem}
+.footer span{color:#58a6ff}
+</style></head><body>
+<h2>🏗️ MiMo DataPilot Architecture</h2>
+<p class="sub">End-to-end data intelligence pipeline — from schema discovery to cost optimization</p>
+<div class="pipeline">
+<div class="step"><div class="icon">🔌</div><div class="name">Connect</div><div class="desc">6 databases</div></div>
+<div class="arrow">→</div>
+<div class="step"><div class="icon">🔍</div><div class="name">Schema Scan</div><div class="desc">Tables & columns</div></div>
+<div class="arrow">→</div>
+<div class="step"><div class="icon">📊</div><div class="name">Quality Check</div><div class="desc">42 rules</div></div>
+<div class="arrow">→</div>
+<div class="step core"><div class="icon">🤖</div><div class="name">MiMo AI</div><div class="desc">Analyze & optimize</div></div>
+<div class="arrow">→</div>
+<div class="step"><div class="icon">🔀</div><div class="name">Lineage</div><div class="desc">DAG builder</div></div>
+<div class="arrow">→</div>
+<div class="step"><div class="icon">💰</div><div class="name">Report</div><div class="desc">Savings & actions</div></div>
+</div>
+<div class="grid">
+<div class="box"><h3><span class="icon">🔌</span> Connectors</h3><ul><li>PostgreSQL / MySQL</li><li>BigQuery / Snowflake</li><li>Redshift / SQLite</li><li>Schema introspection</li><li>Query log extraction</li></ul></div>
+<div class="box highlight"><h3><span class="icon">🤖</span> MiMo AI Engine</h3><ul><li>Query optimization</li><li>Schema design review</li><li>Index recommendations</li><li>Cost reduction analysis</li><li>Natural language docs</li></ul></div>
+<div class="box"><h3><span class="icon">📊</span> Quality Engine</h3><ul><li>Null ratio checks</li><li>Uniqueness validation</li><li>Referential integrity</li><li>Freshness monitoring</li><li>Volume anomaly detection</li></ul></div>
+<div class="box"><h3><span class="icon">🔀</span> Lineage Builder</h3><ul><li>SQL dependency parsing</li><li>DAG visualization</li><li>Mermaid diagram export</li><li>Impact analysis</li><li>Column-level lineage</li></ul></div>
+<div class="box"><h3><span class="icon">⚡</span> Query Optimizer</h3><ul><li>Execution plan analysis</li><li>Index suggestions</li><li>CTE rewrites</li><li>Partition pruning</li><li>Before/after comparison</li></ul></div>
+<div class="box"><h3><span class="icon">📄</span> Doc Generator</h3><ul><li>Schema documentation</li><li>Data dictionary</li><li>ERD descriptions</li><li>API docs per table</li><li>Markdown + HTML output</li></ul></div>
+</div>
+<div class="footer">Powered by <span>Xiaomi MiMo v2.5 Pro</span> · MiMo DataPilot v2.0.0</div>
+</body></html>

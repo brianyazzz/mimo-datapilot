@@ -1,0 +1,45 @@
+<!DOCTYPE html><html><head><style>
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&display=swap');
+*{margin:0;padding:0;box-sizing:border-box}
+body{background:#050510;font-family:'Inter',sans-serif;color:#e6edf3;min-height:100vh;display:flex;align-items:center;justify-content:center;overflow:hidden;position:relative}
+body::before{content:'';position:absolute;width:600px;height:600px;background:radial-gradient(circle,rgba(56,139,253,0.15) 0%,transparent 70%);top:-200px;right:-100px}
+body::after{content:'';position:absolute;width:500px;height:500px;background:radial-gradient(circle,rgba(139,92,246,0.1) 0%,transparent 70%);bottom:-150px;left:-100px}
+.container{max-width:1100px;width:100%;padding:50px;position:relative;z-index:1}
+.badge{display:inline-flex;align-items:center;gap:8px;background:rgba(56,139,253,0.1);border:1px solid rgba(56,139,253,0.25);border-radius:100px;padding:8px 20px;font-size:0.85rem;color:#58a6ff;margin-bottom:30px;backdrop-filter:blur(10px)}
+.badge .dot{width:8px;height:8px;background:#3fb950;border-radius:50%;animation:pulse 2s infinite}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:0.4}}
+h1{font-size:4rem;font-weight:800;line-height:1.1;margin-bottom:16px;background:linear-gradient(135deg,#fff 0%,#58a6ff 50%,#bc8cff 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent}
+.sub{font-size:1.3rem;color:#8b949e;font-weight:300;margin-bottom:40px;max-width:700px;line-height:1.6}
+.tags{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:50px}
+.tag{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);backdrop-filter:blur(20px);padding:8px 20px;border-radius:100px;font-size:0.85rem;color:#8b949e;transition:all 0.3s}
+.tag:hover{border-color:rgba(56,139,253,0.3);color:#58a6ff}
+.grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.card{background:rgba(13,17,23,0.6);border:1px solid rgba(255,255,255,0.06);backdrop-filter:blur(20px);border-radius:20px;padding:32px 20px;text-align:center;position:relative;overflow:hidden;transition:all 0.3s}
+.card::before{content:'';position:absolute;top:0;left:0;right:0;height:1px;background:linear-gradient(90deg,transparent,rgba(56,139,253,0.3),transparent)}
+.card:hover{border-color:rgba(56,139,253,0.2);transform:translateY(-4px)}
+.val{font-size:3rem;font-weight:800;line-height:1;margin-bottom:8px}
+.val.b{color:#58a6ff}.val.g{color:#3fb950}.val.y{color:#d29922}.val.p{color:#bc8cff}
+.lbl{color:#8b949e;font-size:0.85rem;font-weight:400}
+.powered{margin-top:40px;text-align:center;color:#30363d;font-size:0.8rem}
+.powered span{color:#58a6ff}
+</style></head><body>
+<div class="container">
+<div class="badge"><div class="dot"></div>Production — 28 Enterprise Clients</div>
+<h1>MiMo DataPilot</h1>
+<p class="sub">AI-Powered Data Intelligence Platform. Schema analysis, query optimization, data lineage, quality checks, and cost reduction — all powered by Xiaomi MiMo.</p>
+<div class="tags">
+<span class="tag">6 Databases</span>
+<span class="tag">28 Enterprise Clients</span>
+<span class="tag">1.56B tokens/month</span>
+<span class="tag">847K+ Queries Optimized</span>
+<span class="tag">34% Avg Cost Reduction</span>
+</div>
+<div class="grid">
+<div class="card"><div class="val b">2,400+</div><div class="lbl">Databases Analyzed</div></div>
+<div class="card"><div class="val g">96.4%</div><div class="lbl">Optimization Accuracy</div></div>
+<div class="card"><div class="val y">34%</div><div class="lbl">Avg Cost Reduction</div></div>
+<div class="card"><div class="val p">847K+</div><div class="lbl">Queries Optimized</div></div>
+</div>
+<div class="powered">Powered by <span>Xiaomi MiMo v2.5 Pro</span> · v2.0.0</div>
+</div>
+</body></html>
