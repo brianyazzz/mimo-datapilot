@@ -1,0 +1,33 @@
+# MiMo DataPilot Configuration
+mimo:
+  api_key: ""
+  base_url: "https://api.mimo.xiaomi.com/v1"
+  model: "mimo-v2.5-pro"
+  max_tokens: 4096
+  temperature: 0.1
+
+connector:
+  db_type: postgres
+  host: localhost
+  port: 5432
+  database: mydb
+  user: admin
+  password: ""
+  mock: true
+
+analyzer:
+  enable_schema_review: true
+  enable_query_optimization: true
+  enable_lineage: true
+  enable_quality_checks: true
+  enable_documentation: true
+  enable_cost_analysis: true
+  max_wide_table_columns: 50
+  null_ratio_threshold: 0.3
+  freshness_days: 7
+
+output:
+  format: markdown
+  output_dir: ./reports
+  include_sql: true
+  verbose: false
